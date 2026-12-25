@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TapCode Labs — Websites, crafted with care.</title>
+  <meta name="description" content="TapCode Labs designs fast, modern websites for shops, startups and local businesses.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div class="pointer-glow" id="pointerGlow" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <a href="index.html" class="logo" aria-label="TapCode Labs Home">
+      <svg class="logo-icon" viewBox="0 0 42 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="39" height="29" rx="4" stroke="#D6B573" stroke-width="2"/>
+        <line x1="1.5" y1="8.5" x2="40.5" y2="8.5" stroke="#D6B573" stroke-width="1.5"/>
+        <circle cx="6.5" cy="5" r="1.2" fill="#D6B573"/>
+        <circle cx="11" cy="5" r="1.2" fill="#D6B573"/>
+        <text x="6.5" y="22.5" fill="#D6B573" font-family="monospace" font-size="11.5" font-weight="600">tap_</text>
+      </svg>
+      <span class="logo-text">
+        <span class="logo-title">TAPCODE</span>
+        <span class="logo-sub">LABS</span>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="services.html" data-nav="services">Services</a>
+      <a href="work.html" data-nav="work">Work</a>
+      <a href="about.html" data-nav="about">About</a>
+      <a href="pricing.html" data-nav="pricing">Prices</a>
+      <a href="contact.html" data-nav="contact">Contact</a>
+      <a href="https://wa.me/910000000000?text=Hi%20TapCode%20Labs%2C%20I%20would%20like%20a%20free%20quote%20for%20a%20website." target="_blank" rel="noopener" class="btn btn-gold">WhatsApp us</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow reveal">Website studio</p>
+          <h1 class="display reveal" style="--d:.08s">Websites,<br><em>crafted with care.</em></h1>
+          <p class="lede reveal" style="--d:.16s">Fast, modern websites for shops, startups and local businesses. Made to look sharp and load quickly on every phone.</p>
+          <div class="hero-actions reveal" style="--d:.24s">
+            <a href="contact.html" class="btn btn-gold">Get a free quote</a>
+            <a href="work.html" class="btn btn-ghost">See our work</a>
+          </div>
+          <div class="hero-meta reveal" style="--d:.32s">
+            <div><strong>5–7 days</strong><span>Typical landing page</span></div>
+            <div><strong>2 makers</strong><span>You talk to both of us</span></div>
+            <div><strong>Every screen</strong><span>Tested before launch</span></div>
+          </div>
+        </div>
+
+        <div class="stage reveal" style="--d:.2s" aria-hidden="true">
+          <div class="ring"></div>
+          <div class="orb orb-a"></div>
+          <div class="orb orb-b"></div>
+          <div class="browser">
+            <div class="browser-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <div class="browser-url">tapcodelabs.com</div>
+            </div>
+            <div class="browser-body">
+              <div class="fake-line w1"></div>
+              <div class="fake-line w2"></div>
+              <div class="fake-line w3"></div>
+              <div class="fake-cards">
+                <div class="fake-card preview-main">
+                  <img class="preview-image" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="" loading="lazy" decoding="async">
+                  <span class="preview-caption">Studio website</span>
+                </div>
+                <div class="preview-stack">
+                  <div class="fake-card">
+                    <img class="preview-image" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="" loading="lazy" decoding="async">
+                  </div>
+                  <div class="fake-card">
+                    <img class="preview-image" src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="" loading="lazy" decoding="async">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee">
+        <span><i>✦</i> Business websites</span>
+        <span><i>✦</i> Landing pages</span>
+        <span><i>✦</i> Online shops</span>
+        <span><i>✦</i> Redesigns</span>
+        <span><i>✦</i> Phone-first layouts</span>
+        <span><i>✦</i> Care after launch</span>
+        <span><i>✦</i> Business websites</span>
+        <span><i>✦</i> Landing pages</span>
+        <span><i>✦</i> Online shops</span>
+        <span><i>✦</i> Redesigns</span>
+        <span><i>✦</i> Phone-first layouts</span>
+        <span><i>✦</i> Care after launch</span>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head scroll-reveal">
+          <div>
+            <p class="eyebrow">What we make</p>
+            <h2>Four ways to show up online.</h2>
+          </div>
+          <a href="services.html" class="btn btn-ghost">All services</a>
+        </div>
+        <div class="bento">
+          <a class="tile scroll-reveal" href="services.html#business">
+            <img class="tile-image" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Bright collaborative studio workspace" loading="lazy" decoding="async">
+            <span class="num">01</span>
+            <h3>Business websites</h3>
+            <p>A polished home for your company, with room to explain your services, tell your story, and make it easy to get in touch.</p>
+            <span class="go">Explore →</span>
+          </a>
+          <a class="tile scroll-reveal" href="services.html#landing" style="transition-delay:.08s">
+            <img class="tile-image" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Laptop displaying a clear analytics dashboard" loading="lazy" decoding="async">
+            <span class="num">02</span>
+            <h3>Landing pages</h3>
+            <p>A focused page for a launch, offer, or service, with a clear message and a simple next step.</p>
+            <span class="go">Explore →</span>
+          </a>
+          <a class="tile scroll-reveal" href="services.html#shop" style="transition-delay:.14s">
+            <img class="tile-image" src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Fresh produce arranged at a neighborhood market" loading="lazy" decoding="async">
+            <span class="num">03</span>
+            <h3>Online shops</h3>
+            <p>Give your products a tidy storefront that is easy to browse, understand, and buy from on a phone.</p>
+            <span class="go">Explore →</span>
+          </a>
+          <a class="tile scroll-reveal" href="services.html#redesign" style="transition-delay:.2s">
+            <img class="tile-image" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Laptop and notebook on a clean web design desk" loading="lazy" decoding="async">
+            <span class="num">04</span>
+            <h3>Redesigns</h3>
+            <p>Keep the parts of your site that work, and give the rest a faster, clearer, phone-friendly refresh.</p>
+            <span class="go">Explore →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head scroll-reveal">
+          <div>
+            <p class="eyebrow">The details matter</p>
+            <h2>More than a good-looking page.</h2>
+          </div>
+        </div>
+        <div class="values">
+          <article class="value scroll-reveal">
+            <h3>Clear from the first visit</h3>
+            <p>Useful headings and thoughtful page structure help visitors quickly understand what you do and who you help.</p>
+          </article>
+          <article class="value scroll-reveal">
+            <h3>Comfortable on every screen</h3>
+            <p>Readable type, responsive layouts, and easy-to-tap buttons make the experience feel natural on phones and desktops.</p>
+          </article>
+          <article class="value scroll-reveal">
+            <h3>Built around the next step</h3>
+            <p>Whether someone should call, message, or place an order, we make that action easy to spot and follow.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head scroll-reveal">
+          <div>
+            <p class="eyebrow">Selected demos</p>
+            <h2>Work you can picture.</h2>
+            <p class="lede">A few sample directions to show how a site can fit the business behind it.</p>
+          </div>
+          <a href="work.html" class="btn btn-ghost">View the studio</a>
+        </div>
+        <div class="work-layout">
+          <a class="project scroll-reveal" href="work.html#atelier">
+            <div class="shot"><img class="shot-inner" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1400&amp;q=85" alt="Warm, considered interior for the Atelier North studio concept" loading="lazy" decoding="async"><span class="pill">DEMO</span></div>
+            <div class="project-meta"><h3>Atelier North</h3><span class="tag">Business site</span></div>
+          </a>
+          <a class="project scroll-reveal" href="work.html#lumen">
+            <div class="shot"><img class="shot-inner" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Clean digital dashboard for the Lumen Launch concept" loading="lazy" decoding="async"><span class="pill">DEMO</span></div>
+            <div class="project-meta"><h3>Lumen Launch</h3><span class="tag">Landing page</span></div>
+          </a>
+          <a class="project scroll-reveal" href="work.html#market">
+            <div class="shot"><img class="shot-inner" src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Colorful market produce for the Market and Co. shop concept" loading="lazy" decoding="async"><span class="pill">DEMO</span></div>
+            <div class="project-meta"><h3>Market & Co.</h3><span class="tag">Online shop</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px">
+      <div class="container">
+        <div class="section-head scroll-reveal">
+          <div>
+            <p class="eyebrow">How it works</p>
+            <h2>A short path to launch.</h2>
+          </div>
+        </div>
+        <div class="steps">
+          <article class="step scroll-reveal"><h3>Talk</h3><p>We learn about your business, your audience, and what a visitor should be able to do.</p></article>
+          <article class="step scroll-reveal"><h3>Design</h3><p>You review the page structure and visual direction before development begins.</p></article>
+          <article class="step scroll-reveal"><h3>Build</h3><p>We put the site together, check the details, and test it across phones and desktops.</p></article>
+          <article class="step scroll-reveal"><h3>Go live</h3><p>We help launch your site and remain available for updates and support afterwards.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="container scroll-reveal">
+        <blockquote>You speak with the two people who actually make the site.</blockquote>
+        <cite>TapCode Labs</cite>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head scroll-reveal">
+          <div>
+            <p class="eyebrow">Prices</p>
+            <h2>Clear starting points.</h2>
+          </div>
+          <a href="pricing.html" class="btn btn-ghost">Compare packages</a>
+        </div>
+        <div class="price-grid">
+          <article class="price scroll-reveal">
+            <h3>Starter</h3>
+            <p class="lede">Landing page</p>
+            <p class="amount"><small>from</small>₹9,999</p>
+            <a href="contact.html" class="btn btn-ghost btn-full">Get a quote</a>
+          </article>
+          <article class="price featured scroll-reveal">
+            <span class="badge">Most popular</span>
+            <h3>Business</h3>
+            <p class="lede">Multi-page site</p>
+            <p class="amount"><small>from</small>₹24,999</p>
+            <a href="contact.html" class="btn btn-gold btn-full">Get a quote</a>
+          </article>
+          <article class="price scroll-reveal">
+            <h3>Shop</h3>
+            <p class="lede">Online store</p>
+            <p class="amount"><small>from</small>₹49,999</p>
+            <a href="contact.html" class="btn btn-ghost btn-full">Get a quote</a>
+          </article>
+        </div>
+        <p class="note">Starting prices; domain, hosting, and paid third-party services are quoted separately. We confirm the full price before work begins.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:flex-end;border:1px solid var(--border);border-radius:28px;padding:36px 32px;background:linear-gradient(120deg, rgba(214,181,115,.12), transparent 50%)">
+        <div class="scroll-reveal">
+          <p class="eyebrow">Start a project</p>
+          <h2 class="display" style="font-size:clamp(2.6rem,5vw,4.4rem)">Let’s build<br><em>your website.</em></h2>
+        </div>
+        <div class="hero-actions scroll-reveal">
+          <a href="contact.html" class="btn btn-gold">Send a note</a>
+          <a href="https://wa.me/910000000000?text=Hi%20TapCode%20Labs%2C%20I%20want%20to%20talk%20about%20a%20website." target="_blank" rel="noopener" class="btn btn-ghost">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo" style="margin-bottom:12px">
+            <span class="logo-text"><span class="logo-title">TAPCODE</span><span class="logo-sub">LABS</span></span>
+          </a>
+          <p>A small studio for websites that feel considered — and work on a phone.</p>
+        </div>
+        <div>
+          <h4>Studio</h4>
+          <a href="services.html">Services</a>
+          <a href="work.html">Work</a>
+          <a href="about.html">About</a>
+          <a href="pricing.html">Prices</a>
+        </div>
+        <div>
+          <h4>Visit</h4>
+          <a href="contact.html">Contact</a>
+          <a href="mailto:hello@tapcodelabs.com">hello@tapcodelabs.com</a>
+          <a href="https://instagram.com/TapCodeLabs" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <div>
+          <h4>Start</h4>
+          <a href="https://wa.me/910000000000" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="contact.html">Free quote</a>
+        </div>
+      </div>
+      <div class="footer-base">
+        <span>© 2026 TapCode Labs</span>
+        <span>tapcodelabs.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/910000000000?text=Hi%20TapCode%20Labs%2C%20I%20want%20to%20talk%20about%20a%20website." target="_blank" rel="noopener" class="floating-wa" aria-label="Message us on WhatsApp"><img src="whatsapp.svg" alt="" aria-hidden="true"></a>
+  <script src="script.js"></script>
+</body>
+</html>

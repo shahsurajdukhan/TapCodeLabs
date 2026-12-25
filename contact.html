@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — TapCode Labs</title>
+  <meta name="description" content="Get a free website quote from TapCode Labs on WhatsApp or by message.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+  <div class="pointer-glow" id="pointerGlow" aria-hidden="true"></div>
+  <header class="navbar" id="navbar">
+    <a href="index.html" class="logo" aria-label="TapCode Labs Home">
+      <svg class="logo-icon" viewBox="0 0 42 32" fill="none" aria-hidden="true">
+        <rect x="1.5" y="1.5" width="39" height="29" rx="4" stroke="#D6B573" stroke-width="2"/>
+        <line x1="1.5" y1="8.5" x2="40.5" y2="8.5" stroke="#D6B573" stroke-width="1.5"/>
+        <circle cx="6.5" cy="5" r="1.2" fill="#D6B573"/><circle cx="11" cy="5" r="1.2" fill="#D6B573"/>
+        <text x="6.5" y="22.5" fill="#D6B573" font-family="monospace" font-size="11.5" font-weight="600">tap_</text>
+      </svg>
+      <span class="logo-text"><span class="logo-title">TAPCODE</span><span class="logo-sub">LABS</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="services.html" data-nav="services">Services</a>
+      <a href="work.html" data-nav="work">Work</a>
+      <a href="about.html" data-nav="about">About</a>
+      <a href="pricing.html" data-nav="pricing">Prices</a>
+      <a href="contact.html" data-nav="contact">Contact</a>
+      <a href="https://wa.me/910000000000?text=Hi%20TapCode%20Labs%2C%20I%20would%20like%20a%20free%20quote%20for%20a%20website." target="_blank" rel="noopener" class="btn btn-gold">WhatsApp us</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+
+  <main class="page">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow reveal">Contact</p>
+        <h1 class="reveal" style="--d:.08s">Let’s build your website.</h1>
+        <p class="lede reveal" style="--d:.16s">WhatsApp is the fastest reply. The form opens a pre-filled chat so you do not have to start from a blank message.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px">
+      <div class="container contact-layout">
+        <div class="scroll-reveal">
+          <ul class="contact-list">
+            <li>
+              <span>WhatsApp</span>
+              <a href="https://wa.me/910000000000" target="_blank" rel="noopener">+91 XXXXX XXXXX</a>
+            </li>
+            <li>
+              <span>Email</span>
+              <a href="mailto:hello@tapcodelabs.com">hello@tapcodelabs.com</a>
+            </li>
+            <li>
+              <span>Instagram</span>
+              <a href="https://instagram.com/TapCodeLabs" target="_blank" rel="noopener">@TapCodeLabs</a>
+            </li>
+          </ul>
+          <p class="note">Replace the placeholder number in the page and in script.js before launch.</p>
+        </div>
+
+        <form class="form scroll-reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="Your phone number" required>
+          </div>
+          <div class="form-group">
+            <label for="package">What are you considering?</label>
+            <select id="package" name="package">
+              <option>Not sure yet</option>
+              <option>Starter — landing page</option>
+              <option>Business — multi-page site</option>
+              <option>Shop — online store</option>
+              <option>A redesign</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="need">What do you need?</label>
+            <textarea id="need" name="need" rows="4" placeholder="Tell us briefly about your website..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Send on WhatsApp</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container faq">
+        <p class="eyebrow">Before you write</p>
+        <div class="accordion">
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false"><span>How long does a website take?</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+            <div class="accordion-content"><p>Most landing pages take 5–7 days. Multi-page business websites and online stores typically take 2–3 weeks depending on your requirements.</p></div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false"><span>How much does it cost?</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+            <div class="accordion-content"><p>Pricing follows the number of pages and features. Send the form for a clear quote with no hidden charges.</p></div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false"><span>What do you need from me?</span><span class="accordion-icon" aria-hidden="true">+</span></button>
+            <div class="accordion-content"><p>Your logo if you have one, a few photos, and the basics of what you offer. We can help organise the text.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><p>A small studio for websites that feel considered — and work on a phone.</p></div>
+        <div><h4>Studio</h4><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About</a><a href="pricing.html">Prices</a></div>
+        <div><h4>Visit</h4><a href="contact.html">Contact</a><a href="mailto:hello@tapcodelabs.com">hello@tapcodelabs.com</a><a href="https://instagram.com/TapCodeLabs" target="_blank" rel="noopener">Instagram</a></div>
+        <div><h4>Start</h4><a href="https://wa.me/910000000000" target="_blank" rel="noopener">WhatsApp</a><a href="contact.html">Free quote</a></div>
+      </div>
+      <div class="footer-base"><span>© 2026 TapCode Labs</span><span>tapcodelabs.com</span></div>
+    </div>
+  </footer>
+  <a href="https://wa.me/910000000000?text=Hi%20TapCode%20Labs%2C%20I%20want%20to%20talk%20about%20a%20website." target="_blank" rel="noopener" class="floating-wa" aria-label="Message us on WhatsApp"><img src="whatsapp.svg" alt="" aria-hidden="true"></a>
+  <script src="script.js"></script>
+</body>
+</html>

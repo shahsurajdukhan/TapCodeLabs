@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 32">
+  <rect x="1.5" y="1.5" width="39" height="29" rx="4" fill="#0B0B0D" stroke="#D6B573" stroke-width="2"/>
+  <line x1="1.5" y1="8.5" x2="40.5" y2="8.5" stroke="#D6B573" stroke-width="1.5"/>
+  <circle cx="6.5" cy="5" r="1.2" fill="#D6B573"/>
+  <circle cx="11" cy="5" r="1.2" fill="#D6B573"/>
+  <text x="7" y="22" fill="#D6B573" font-family="monospace" font-size="9" font-weight="700">tap</text>
+</svg>
