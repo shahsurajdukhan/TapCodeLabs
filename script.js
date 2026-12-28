@@ -1,7 +1,7 @@
 /* TapCode Labs — navigation, motion, accordion, contact form */
 
 document.addEventListener('DOMContentLoaded', () => {
-  const WHATSAPP_NUMBER = '910000000000';
+  const WHATSAPP_NUMBER = '918469049202';
 
   const navbar = document.getElementById('navbar');
   const menuToggle = document.getElementById('menuToggle');
